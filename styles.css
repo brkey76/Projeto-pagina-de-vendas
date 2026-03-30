@@ -1,0 +1,122 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+#mascara {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #eeaeca;
+  background: radial-gradient(
+    circle,
+    rgba(238, 174, 202, 0) 0%,
+    rgba(120, 28, 28, 0.4) 100%
+  );
+  z-index: -1;
+}
+#mascara2 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: -1;
+}
+#backgroundVideo {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+.product-image {
+  height: 35vh;
+  border-radius: 2vw;
+  border: 5px solid #fff;
+}
+#product {
+  width: 60vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  border-radius: 10px;
+}
+#container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: rgba(228, 196, 150, 0.8);
+  width: 40vw;
+  height: 100vh;
+}
+#aling {
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+#logo {
+  max-width: 30vw;
+  margin-bottom: 20px;
+}
+.layout{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.product{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin: 1vh;
+    padding: 1vh;
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 3vh;
+    gap: 5px;
+    width: 20vw;
+    height: 45vh;
+}
+#sobre {
+    margin: 10px;
+    width: 38vw;
+}
+button {
+    margin: 10px;
+    padding: 10px 20px;
+    background-color: #550b0b;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: #fff;
+    font-size: 16px;
+}
+button:hover {
+    background-color: #7a0c0c;
+}
+button:active {
+    background-color: #9c0d0d;
+}
+.sobre-produto{
+    width: 28vw;
+}
+.price{
+    font-size: 24px;
+    font-weight: bold;
+    color: #550b0b;
+}
